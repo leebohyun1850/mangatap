@@ -1,4 +1,4 @@
-const CACHE = 'mangatap-v8';
+const CACHE = 'mangatap-v9';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
